@@ -1,0 +1,18 @@
+CITTÀ IN GUERRA — deathmatch multiplayer dall'alto
+
+Questo pacchetto contiene il gioco + un piccolo server (Node.js) che fa da tramite tra i giocatori.
+Il server serve anche la pagina: basta aprire il suo indirizzo da qualsiasi telefono.
+
+ONLINE GRATIS SU RENDER (circa 10 minuti, da computer)
+ 1. Crea un account su https://github.com e un nuovo repository (anche privato).
+    "Add file" > "Upload files": trascina TUTTO il contenuto di questa cartella (non serve node_modules).
+ 2. Crea un account su https://render.com (accedi con GitHub).
+ 3. New > Web Service > scegli il repository.
+    Runtime: Node · Build Command: npm install · Start Command: npm start · Instance: Free.
+ 4. A deploy finito Render mostra un indirizzo https://....onrender.com: aprilo dal telefono
+    e usa "Aggiungi a schermata Home".
+ Nota: il piano gratuito si "addormenta" dopo ~15 minuti senza visite; la prima apertura può
+ impiegare circa un minuto.
+
+IN LOCALE
+ npm install && npm start, poi http://localhost:3000 (stesso Wi-Fi: indirizzo "Rete locale" mostrato dal server).

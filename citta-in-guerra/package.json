@@ -1,0 +1,13 @@
+{
+  "name": "citta-in-guerra",
+  "version": "1.0.0",
+  "description": "RPG multiplayer dall'alto in una città in guerra generata a caso",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
